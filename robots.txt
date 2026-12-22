@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://nishtek.in/vidya-labs/sitemap.xml

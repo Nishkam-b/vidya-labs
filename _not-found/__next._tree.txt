@@ -1,0 +1,4 @@
+:HL["/vidya-labs/_next/static/chunks/0utx4aq53h47f.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"dRCochupP9IVt7DkPW_FN","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
