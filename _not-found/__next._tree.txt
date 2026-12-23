@@ -1,4 +1,4 @@
-:HL["/vidya-labs/_next/static/chunks/1eytq-kbwxcbe.css","style"]
+:HL["/vidya-labs/_next/static/chunks/1xvu5htne_1tz.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"gA2_xlyNXFPq3zoCL0LKp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"QmrAriu9RieMXFlCmKzuq","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
