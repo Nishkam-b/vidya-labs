@@ -1,6 +1,6 @@
-:HL["/vidya-labs/_next/static/chunks/0utx4aq53h47f.css","style"]
+:HL["/vidya-labs/_next/static/chunks/1eytq-kbwxcbe.css","style"]
 :HL["/vidya-labs/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"suggest","h":64,"c":"$Q3"}]]
 1:[["children",{"s":"(site)","c":"$Q2"}]]
-0:{"b":"dRCochupP9IVt7DkPW_FN","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"gA2_xlyNXFPq3zoCL0LKp","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
